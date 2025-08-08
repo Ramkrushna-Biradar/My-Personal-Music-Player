@@ -1,0 +1,49 @@
+[
+  {
+    "title": "Light and Darkness",
+    "artist": "Luna Waves",
+    "filePath": "music/light-and-darkness-110414.mp3",
+    "albumImage": "images/image1.jpeg"
+  },
+  {
+    "title": "Ab Tumhare Hawale Watan",
+    "artist": "Sonu Nigam,alka y",
+    "filePath": "music/Ab Tumhare Hawale Watan.mp3",
+    "albumImage": "images/image2.jpeg"
+  },{
+    "title": "Ekadantaya Vakratundaya",
+    "artist": "Shankar Mahadevan",
+    "filePath": "music/Ekadantaya Vakratundaya.mp3",
+    "albumImage": "images/image3.jpeg"
+  },{
+    "title": "first-love-flicker",
+    "artist": "G jain",
+    "filePath": "music/first-love-flicker.mp3",
+    "albumImage": "images/image4.jpeg"
+  },{
+    "title": "Kamariya",
+    "artist": "N joshi",
+    "filePath": "music/Kamariya.mp3",
+    "albumImage": "images/image5.jpeg"
+  },{
+    "title": "Jay-Jaykara",
+    "artist": "kailash khair",
+    "filePath": "music/Jay-Jaykara.mp3",
+    "albumImage": "images/image7.jpeg"
+  },{
+    "title": "Om Namah Shivaya",
+    "artist": "Kannappa",
+    "filePath": "music/Om Namah Shivaya From Kannappa.mp3",
+    "albumImage": "images/image8.jpeg"
+  },{
+    "title": "Shiv Tandav Stotram",
+    "artist": "Shankar Mahadevan",
+    "filePath": "music/light-and-darkness-110414.mp3",
+    "albumImage": "images/image9.jpeg"
+  },{
+    "title": "Arambh hai Prachand",
+    "artist": "Piyush Mishra",
+    "filePath": "music/Arambh hai.mp3",
+    "albumImage": "images/image10.jpeg"
+  }
+]

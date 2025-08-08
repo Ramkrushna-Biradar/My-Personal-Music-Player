@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.music {
+  height: 100vh;
+  width: 100vw;
+  background: url("images/image5.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 5px;
+}
+
+header {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.player-container {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 10px;
+  width: 95%;
+  max-width: 560px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.now-playing {
+  text-align: center;
+}
+
+#album-art {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin: 0 auto 10px;
+}
+
+#song-title {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+#artist-name {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-bottom: 5px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.controls button {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.seek-volume input[type="range"] {
+  width: 100%;
+  margin: 3px 0;
+}
+
+.timestamps {
+  font-size: 0.8rem;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin: 5px 0;
+}
+
+.features input[type="text"] {
+  grid-column: span 4;
+  padding: 6px;
+  border: none;
+  border-radius: 5px;
+}
+
+.features button {
+  padding: 6px;
+  font-size: 0.8rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.features button:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.playlist {
+  flex: 1;
+  overflow-y: auto;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  padding: 5px;
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 8px;
+}
+
+.playlist-item {
+  padding: 4px;
+  margin: 2px 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.playlist-item:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.playlist-item.active {
+  background-color: rgba(0, 128, 255, 0.3);
+  font-weight: bold;
+}
+
+.playlist-item.favorite::after {
+  content: " ★";
+  color: gold;
+}correct  given the css so that it fit on screen  

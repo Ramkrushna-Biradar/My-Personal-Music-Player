@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Personal Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="music">
+    <header>
+      <span>🎵</span> My Music Player
+    </header>
+
+    <div class="player-container">
+      <div class="now-playing">
+        <img id="album-art" src="music.jpeg" alt="Album Art" />
+        <h2 id="song-title">Song Title</h2>
+        <h3 id="artist-name">Artist Name</h3>
+      </div>
+
+      <audio id="audio"></audio>
+
+      <div class="controls">
+        <button onclick="prevSong()">⏮️</button>
+        <button onclick="togglePlayPause()" id="play-pause">▶️</button>
+        <button onclick="nextSong()">⏭️</button>
+      </div>
+
+      <div class="seek-volume">
+        <input type="range" id="seek-bar" value="0" />
+        <input type="range" id="volume-bar" min="0" max="1" step="0.1" value="1" />
+      </div>
+
+      <div class="timestamps">
+        <span id="current-time">00:00</span> / <span id="total-duration">00:00</span>
+      </div>
+
+      <div class="features">
+        <input type="text" id="search-bar" placeholder="Search songs..." />
+        <button onclick="toggleFavorite()">❤️ Favorite</button>
+        <button onclick="showFavorites()">⭐ Show Favorites</button>
+        <button onclick="showRecentlyPlayed()">🕒 Recently Played</button>
+        <button onclick="startVoiceSearch()">🎤 Voice Search</button>
+      </div>
+
+      <div class="playlist" id="playlist"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
